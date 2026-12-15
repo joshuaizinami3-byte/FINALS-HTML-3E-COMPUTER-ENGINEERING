@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - 5J COOKERY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="upper-nav">
+        <a href="Home.html" class="logo">
+            <img src="new logo.png" alt="5J Cookery Logo">
+        </a>
+
+        <div class="header-title">
+            <h2>5J COOKERY</h2>
+        </div>
+
+        <div class="header-location">
+            <span>Mandaue CITY, Cebu</span>
+            <img src="OIP.jpeg" alt="Location Icon">
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="About us page.html">About us</a></li>
+            <li><a href="Contact page.html">Contact</a></li>
+            <li><a href="Profile page.html">Profile</a></li>
+        </ul>
+    </nav>
+
+    <div class="profile-page-wrapper">
+        <aside class="profile-sidebar">
+            <div class="sidebar-user-box">
+                <img src="Profile.jpeg" alt="User Profile" class="sidebar-avatar">
+                <h3>Chef / Member</h3>
+                <p>5J Cookery Account</p>
+            </div>
+
+            <ul class="sidebar-menu">
+                <li><a href="User.html">Users</a></li>
+                <li><a href="Settings.html" class="active-side">Settings</a></li>
+                <li><a href="Notification.html">Notification</a></li>
+                <li><a href="Log out.html">Log out</a></li>
+            </ul>
+        </aside>
+
+        <main class="profile-content-card">
+            <div class="profile-card-header">
+                <h1>Account &amp; App Settings</h1>
+                <p>Configure your preferences, notifications, and display options for 5J Cookery.</p>
+            </div>
+
+            <form class="settings-form">
+                <div class="settings-group">
+                    <h3>Preferences</h3>
+
+                    <div class="setting-row">
+                        <div class="setting-info">
+                            <h4>Order &amp; Recipe Alerts</h4>
+                            <p>Receive notifications when new orders or recipe updates arrive.</p>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="setting-row">
+                        <div class="setting-info">
+                            <h4>Email Summaries</h4>
+                            <p>Get daily recaps of inquiries and menu activity.</p>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="setting-row">
+                        <div class="setting-info">
+                            <h4>Public Profile Visibility</h4>
+                            <p>Allow other team members in Mandaue City to view your profile card.</p>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="settings-group">
+                    <h3>Regional &amp; Display</h3>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="language-select">Language</label>
+                            <select id="language-select" class="settings-select">
+                                <option value="en" selected>English</option>
+                                <option value="ceb">Cebuano / Bisaya</option>
+                                <option value="fil">Filipino / Tagalog</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timezone-select">Time Zone</label>
+                            <select id="timezone-select" class="settings-select">
+                                <option value="asia-manila" selected>Asia/Manila (GMT+8)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-actions settings-actions">
+                    <button type="reset" class="reset-settings-btn">Reset</button>
+                    <button type="submit" class="save-profile-btn">Save Settings</button>
+                </div>
+            </form>
+        </main>
+    </div>
+</body>
+</html>
